@@ -1,0 +1,2 @@
+# bulknode
+hub nodde
